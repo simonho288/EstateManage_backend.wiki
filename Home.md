@@ -20,7 +20,7 @@ EstateManage.net is designed to make life easier for both estate managers and te
 
 ## Features
 
-1. Tenant Mobile App features (available in another repo)
+1. Tenant Mobile App features (available in another repo [/estate-manage-tennantapp](https://github.com/simonho288/estate-manage-tennantapp))
 
 - Tenant registration is easy just scan the registration QR code.
 - Supported tenant types: Residence, car park, shop, owner, tenant, occupant, agent.
