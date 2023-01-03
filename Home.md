@@ -4,7 +4,13 @@
 
 The idea came from an estate committee chairman in Hong Kong in 2020. He felt the estate manager's daily works are tedious and clumsy. He thought it should be automated. And all tenants have their own mobile phones. Much paperwork could be eliminated as he discussed with this repo creator [Simon Ho](https://github.com/simonho288) the requirements, feasibility, costs, and schedule to develop this kind of project. Simon Ho has over 40 years of software development experience and just retired and moved to the beautiful city of Vancouver Canada. The project has been highly confidently fulfilled. So they decided to make it happens. After one year of hard work, the system launched in 2021 in Hong Kong. It gained lots of client attraction and requested to add more features. Unfortunately, at the beginning of 2022 Hong Kong had a COVID-19 severe disaster. Over ten thousand seniors died including Simon's father. The city is locked down and suspended. So the project was held for several months.
 
-On May 2022, [Cloudflare announced D1](https://blog.cloudflare.com/introducing-d1/). Simon thought it's very awesome and excited to experiment with it. It's really really cool edge technology after carefully testing. Simon decided to re-write the EstateManage.Net from Directus + Sqlite in Javascript language, to Cloudflare Workers + D1 in Typescript. From closed source to open source. In addition, from domestic to worldwide. The new system is targeted to launch in 2023 spring.
+On May 2022, [Cloudflare announced D1](https://blog.cloudflare.com/introducing-d1/). Simon thought it's very awesome and excited to experiment with it. It's really really cool edge technology after carefully testing. Simon decided to re-structure and re-write the EstateManage.Net. The huge changes include:
+
+1. From Directus + Sqlite in Javascript language, to Cloudflare Workers + D1 in Typescript.
+2. From closed source to open source.
+3. From domestic to worldwide.
+
+Indeed, these huge changes require not much time. The new system is targeted to launch in 2023 spring.
 
 ## Introduction
 
@@ -67,3 +73,7 @@ If the users face the problem, they can post it on [GitHub Discussions](https://
 ## Conclusion
 
 The EstateManage.Net is a total solution to help estate manager streamline their daily workloads and better serve their tenants. The tenants can get notices on the go or book amenities on their hands. EstateManage.Net is completely free and 100% open source. The creator hopes to make it easier for residents to communicate with their estates, have a better living experience, and reduce the daily work of estate managers.
+
+## Screenshots
+
+_(Available soon)_
